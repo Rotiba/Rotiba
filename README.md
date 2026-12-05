@@ -174,6 +174,21 @@ Worldwide Synergy Ltd.
 
 ## AWS Cloud and Linux Practical Labs
 
+### Featured AWS Practical Project
+
+[AWS EC2–IAM–S3 Integration Lab](https://github.com/Rotiba/aws-ec2-iam-s3-integration)
+
+A hands-on AWS infrastructure project demonstrating:
+
+- Amazon Linux 2023 EC2 deployment.
+- Secure EC2-to-S3 integration.
+- IAM instance roles and permissions.
+- AWS CLI operations.
+- S3 file upload and download.
+- SHA-256 file integrity verification.
+- Secure access without long-term access keys.
+- AWS architecture design and documentation.
+
 My cloud portfolio focuses on practical implementation
 and understanding of AWS infrastructure services.
 
