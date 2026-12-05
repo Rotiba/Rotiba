@@ -104,9 +104,9 @@ Worldwide Synergy Ltd.
 
 | Project | Technical Scope | Period |
 |---|---|---|
-| Federal Mortgage Bank of Nigeria | Sophos, SD-WAN, IPsec VPN and dual ISP failover | 2018–2023 |
-| SMEDAN | MikroTik, enterprise LAN, VPN and Hotspot | 2020–2024 |
-| Nigeria Civil Aviation Authority | Cisco 2911, IPsec VPN over VSAT | 2023 |
+| [Federal Mortgage Bank of Nigeria](https://github.com/Rotiba/enterprise-network-infrastructure-deployment) | Sophos, SD-WAN, IPsec VPN and dual ISP failover | 2018–2023 |
+| [SMEDAN](https://github.com/Rotiba/mikrotik-enterprise-network-infrastructure) | MikroTik, enterprise LAN, VPN and Hotspot | 2020–2024 |
+| [Nigeria Civil Aviation Authority](https://github.com/Rotiba/ncaa-cisco-vsat-vpn-infrastructure) | Cisco 2911, IPsec VPN over VSAT | 2023 |
 | [Federal Ministry of Agriculture](https://github.com/Rotiba/fma-cisco-vsat-vpn-infrastructure) | Six-site Cisco VPN infrastructure | 2012–2016 |
 | [Keystone Bank](https://github.com/Rotiba/keystone-bank-cat6-infrastructure-upgrade) | Eight-branch Cat6 infrastructure upgrade | 2020 |
 | [Budget Office of the Federation](https://github.com/Rotiba/budget-office-enterprise-lan-infrastructure) | Cisco ASA 5510, Catalyst 2960, VLANs and wireless | 2018–2019 |
